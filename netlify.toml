@@ -3,10 +3,16 @@
   publish = "."
   functions = "netlify/functions"
 
+# The photo admin was removed (2026-11-28)
 [[redirects]]
-  from = "/api/admin"
-  to = "/.netlify/functions/admin"
-  status = 200
+  from = "/admin.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/admin"
+  to = "/"
+  status = 301
 
 [[redirects]]
   from = "/api/img"

@@ -2682,14 +2682,10 @@
     document.getElementById('carousel-next').addEventListener('click', () => { advance(); resetTimer(); });
   })();
 
-  // ── Secret admin tap ──
-  let logoTaps = 0, logoTapTimer;
+  // ── Logo: back to the top ──
   document.getElementById('nav-logo-tap').addEventListener('click', function(e) {
     e.preventDefault();
-    logoTaps++;
-    clearTimeout(logoTapTimer);
-    if (logoTaps >= 5) { logoTaps = 0; window.location.href = '/admin.html'; return; }
-    logoTapTimer = setTimeout(() => { logoTaps = 0; }, 1500);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
   // ── Mobile nav ──
