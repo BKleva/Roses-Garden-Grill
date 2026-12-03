@@ -1,2 +1,12 @@
 .netlify
 node_modules/
+
+# Raw media not used by the site
+NEWGMEN*.png
+cater1.jpeg
+fullmen.jpeg
+menu-back.png
+menu-front.png
+triff_photo_*.jpg
+*.mov
+*.heic
